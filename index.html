@@ -249,6 +249,7 @@ h2 em{font-style:italic;color:var(--sage)}
 .move .ballet .a-note{border-radius:66% 16px 16px 16px;padding:24px 22px 24px;font-size:14px}
 .move .running .a-note{border-radius:16px 16px 66% 16px;padding:24px 22px;justify-content:flex-start;background:linear-gradient(to bottom,rgba(24,30,26,.92) 0%,rgba(24,30,26,.84) 55%,rgba(24,30,26,.45) 100%)}
 .move .a-who{font-size:20px}
+@media(hover:none){.wall .arch-ph.inv .a-note,.move .pc .a-note{background:none;border-radius:0;padding:14px 0 0;color:var(--ink-2)}}
 @media(max-width:900px){
   .spread,.spread.flip{grid-template-columns:1fr;gap:36px;margin-top:56px}
   .spread.flip .s-text{order:0}
@@ -261,10 +262,10 @@ h2 em{font-style:italic;color:var(--sage)}
 
 /* contact */
 .contact{text-align:center;padding:140px 0 120px}
-#beyond{padding-bottom:56px}
-#pubs{padding:64px 0 56px}
+#pubs{padding:0 0 56px}
+#beyond{padding:64px 0 56px}
 .contact{padding-top:72px}
-@media(max-width:600px){#beyond{padding-bottom:40px}#pubs{padding:48px 0 40px}.contact{padding-top:56px}}
+@media(max-width:600px){#pubs{padding:0 0 40px}#beyond{padding:48px 0 40px}.contact{padding-top:56px}}
 .contact h2{margin:0 auto;font-size:clamp(38px,5.6vw,72px)}
 .contact .intro{margin:20px auto 0}
 .contact .ctas{justify-content:center}
@@ -358,7 +359,21 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
   </div>
 </section>
 
-<section id="beyond" style="padding-top:0">
+<section id="pubs">
+  <div class="wrap">
+    <p class="label rv">Selected publications</p>
+    <h2 class="rv">The <em>science</em>, on the record.</h2>
+    <div class="pubs">
+      <a class="pub rv" href="https://pubmed.ncbi.nlm.nih.gov/41905514/" target="_blank" rel="noopener"><span class="y">2026</span><div><div class="t">Endothelial STING<sup>V154M</sup> gain-of-function delays resolution of UVB-induced skin injury</div><div class="j">Journal of Investigative Dermatology · first author</div></div><span class="arr">↗</span></a>
+      <a class="pub rv" href="https://pubmed.ncbi.nlm.nih.gov/37611074/" target="_blank" rel="noopener"><span class="y">2024</span><div><div class="t">CDK4/6 inhibition sensitizes intracranial tumors to PD-1 blockade in brain metastasis models</div><div class="j">Clinical Cancer Research</div></div><span class="arr">↗</span></a>
+      <a class="pub rv" href="https://pubmed.ncbi.nlm.nih.gov/36635480/" target="_blank" rel="noopener"><span class="y">2023</span><div><div class="t">Humanized mouse models for immuno-oncology research</div><div class="j">Nature Reviews Clinical Oncology · first author</div></div><span class="arr">↗</span></a>
+      <a class="pub rv" href="https://pubmed.ncbi.nlm.nih.gov/37394142/" target="_blank" rel="noopener"><span class="y">2023</span><div><div class="t">Assessing risk amid uncertainty inside and outside the dermatology clinic</div><div class="j">Journal of the American Academy of Dermatology</div></div><span class="arr">↗</span></a>
+      <a class="pub rv" href="https://pubmed.ncbi.nlm.nih.gov/35209781/" target="_blank" rel="noopener"><span class="y">2022</span><div><div class="t">JAK inhibitors in pediatric inflammatory connective tissue diseases: an update</div><div class="j">Expert Review of Clinical Immunology · first author</div></div><span class="arr">↗</span></a>
+    </div>
+  </div>
+</section>
+
+<section id="beyond">
   <div class="wrap">
     <p class="label rv">Beyond work</p>
     <h2 class="rv">Other things I <em>love</em> doing.</h2>
@@ -406,20 +421,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
           <div><span class="r-k">Favorite fiction</span><div class="r-t">The Little Prince</div><div class="r-a">Antoine de Saint-Exupéry</div></div>
         </div>
       </div>
-    </div>
-  </div>
-</section>
-
-<section id="pubs">
-  <div class="wrap">
-    <p class="label rv">Selected publications</p>
-    <h2 class="rv">The <em>science</em>, on the record.</h2>
-    <div class="pubs">
-      <a class="pub rv" href="https://pubmed.ncbi.nlm.nih.gov/41905514/" target="_blank" rel="noopener"><span class="y">2026</span><div><div class="t">Endothelial STING<sup>V154M</sup> gain-of-function delays resolution of UVB-induced skin injury</div><div class="j">Journal of Investigative Dermatology · first author</div></div><span class="arr">↗</span></a>
-      <a class="pub rv" href="https://pubmed.ncbi.nlm.nih.gov/37611074/" target="_blank" rel="noopener"><span class="y">2024</span><div><div class="t">CDK4/6 inhibition sensitizes intracranial tumors to PD-1 blockade in brain metastasis models</div><div class="j">Clinical Cancer Research</div></div><span class="arr">↗</span></a>
-      <a class="pub rv" href="https://pubmed.ncbi.nlm.nih.gov/36635480/" target="_blank" rel="noopener"><span class="y">2023</span><div><div class="t">Humanized mouse models for immuno-oncology research</div><div class="j">Nature Reviews Clinical Oncology · first author</div></div><span class="arr">↗</span></a>
-      <a class="pub rv" href="https://pubmed.ncbi.nlm.nih.gov/37394142/" target="_blank" rel="noopener"><span class="y">2023</span><div><div class="t">Assessing risk amid uncertainty inside and outside the dermatology clinic</div><div class="j">Journal of the American Academy of Dermatology</div></div><span class="arr">↗</span></a>
-      <a class="pub rv" href="https://pubmed.ncbi.nlm.nih.gov/35209781/" target="_blank" rel="noopener"><span class="y">2022</span><div><div class="t">JAK inhibitors in pediatric inflammatory connective tissue diseases: an update</div><div class="j">Expert Review of Clinical Immunology · first author</div></div><span class="arr">↗</span></a>
     </div>
   </div>
 </section>
@@ -477,7 +478,7 @@ document.querySelectorAll('.rv').forEach((el,i)=>{
 (function(){
   const c=document.getElementById('cells'),x=c.getContext('2d');
   const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let W,H,dpr,cells=[],m={x:-1e4,y:-1e4,on:false},run=true,pal,sprites=new Map();
+  let W,H,dpr,cells=[],m={x:-1e4,y:-1e4,on:false},run=true,pal,sprites=new Map(),last=0,looping=false;
 
   // seeded random so each cell keeps its own shape when re-rendered
   function rng(seed){let s=seed>>>0||1;return()=>((s=Math.imul(s^s>>>15,1|s)+0x6D2B79F5|0,((s^s>>>14)>>>0)/4294967296))}
@@ -581,7 +582,11 @@ document.querySelectorAll('.rv').forEach((el,i)=>{
   }
   function size(){
     dpr=Math.min(devicePixelRatio||1,2);
+    const oldW=W;
     W=c.clientWidth;H=c.clientHeight;c.width=W*dpr;c.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0);
+    // phones fire "resize" whenever the address bar slides in or out while scrolling;
+    // if only the height changed, keep every cell where it is instead of reshuffling
+    if(cells.length&&W===oldW)return;
     sprites.clear();
     const A=W*H,s=W<600?.8:1,list=[];
     const add=(t,n)=>{for(let i=0;i<n;i++)list.push(make(t,s))};
@@ -603,23 +608,25 @@ document.querySelectorAll('.rv').forEach((el,i)=>{
   }
 
   function frame(t){
+    // time-based motion: same speed at 30, 60 or 120 frames per second
+    const dt=last?Math.min((t-last)/16.667,3):1;last=t;
     x.clearRect(0,0,W,H);
     if(!still){
       for(const p of cells){
         if((p.type==='lym'||p.type==='rlym')&&m.on){ // only lymphocytes follow the cursor
           const dx=m.x-p.x,dy=m.y-p.y,d=Math.hypot(dx,dy);
-          if(d<300&&d>p.r*2){const f=(1-d/300)*.01;p.vx+=dx/d*f;p.vy+=dy/d*f}
+          if(d<300&&d>p.r*2){const f=(1-d/300)*.01*dt;p.vx+=dx/d*f;p.vy+=dy/d*f}
         }
-        p.vx+=Math.cos(t*.0003+p.ph)*.0025;p.vy+=Math.sin(t*.00027+p.ph)*.0025;
+        p.vx+=Math.cos(t*.0003+p.ph)*.0025*dt;p.vy+=Math.sin(t*.00027+p.ph)*.0025*dt;
       }
       // gentle separation so cells don't pile up
       for(let i=0;i<cells.length;i++)for(let j=i+1;j<cells.length;j++){
         const a=cells[i],b=cells[j];if(a.type==='plt'||b.type==='plt')continue;
         const dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||1,min=(a.r+b.r)*1.05;
-        if(d<min){const f=(min-d)/min*.04;a.vx-=dx/d*f;a.vy-=dy/d*f;b.vx+=dx/d*f;b.vy+=dy/d*f}
+        if(d<min){const f=(min-d)/min*.04*dt;a.vx-=dx/d*f;a.vy-=dy/d*f;b.vx+=dx/d*f;b.vy+=dy/d*f}
       }
       for(const p of cells){
-        p.vx*=.985;p.vy*=.985;p.x+=p.vx;p.y+=p.vy;p.rot+=p.vr;
+        const k=Math.pow(.985,dt);p.vx*=k;p.vy*=k;p.x+=p.vx*dt;p.y+=p.vy*dt;p.rot+=p.vr*dt;
         const e=p.r+10;
         if(p.x<-e)p.x=W+e;if(p.x>W+e)p.x=-e;if(p.y<-e)p.y=H+e;if(p.y>H+e)p.y=-e;
       }
@@ -631,8 +638,9 @@ document.querySelectorAll('.rv').forEach((el,i)=>{
       else if(p.motile){const b=.025*Math.sin(t*.0013+p.ph);x.scale(1+b,1-b)} // amoeboid breathing
       x.drawImage(s,-w/2,-w/2,w,w);x.restore();
     }
-    if(run&&!still)requestAnimationFrame(frame);
+    if(run&&!still)requestAnimationFrame(frame);else{looping=false;last=0}
   }
+  function start(){if(!looping&&!still){looping=true;last=0;requestAnimationFrame(frame)}}
   function retheme(){palette();sprites.clear();if(still)frame(0)}
   palette();size();
   new MutationObserver(retheme).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
@@ -641,8 +649,10 @@ document.querySelectorAll('.rv').forEach((el,i)=>{
   const hero=c.parentElement;
   hero.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();m.x=e.clientX-r.left;m.y=e.clientY-r.top;m.on=true});
   hero.addEventListener('pointerleave',()=>m.on=false);
-  new IntersectionObserver(([e])=>{const was=run;run=e.isIntersecting;if(run&&!was&&!still)requestAnimationFrame(frame)}).observe(hero);
-  requestAnimationFrame(frame);
+  // on touch screens, stop following once the finger lifts
+  for(const ev of ['pointerup','pointercancel'])hero.addEventListener(ev,e=>{if(e.pointerType!=='mouse')m.on=false});
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)start()}).observe(hero);
+  if(still)frame(0);else start();
 })();
 </script>
 </body>
