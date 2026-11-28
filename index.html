@@ -102,6 +102,16 @@ h1 em{font-style:italic;color:var(--sage);font-weight:300}
   .hero .wrap{grid-template-columns:1fr;gap:48px}
   .portrait{justify-self:start;max-width:280px;order:-1;margin-left:14px}
   }
+@media(max-width:600px){
+  /* phones: headline first, then a half-size portrait, then the paragraph and buttons */
+  .hero .wrap{gap:0}
+  .hero .wrap>div{display:contents}
+  .hero .wrap>div>*{order:2}
+  .hero .wrap>div>h1{order:0}
+  .hero .wrap>.portrait{order:1;max-width:140px;margin:30px 0 4px 8px}
+  .portrait img{height:auto}
+  .portrait::before{inset:-8px -8px 8px 8px}
+  }
 
 /* sections */
 section{padding:112px 0}
