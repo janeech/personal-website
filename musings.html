@@ -294,12 +294,14 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 nav ul a.active{color:var(--sage)}
 .soon{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--muted);padding:24px 0 40px}
 .jj{font-family:"Newsreader",var(--serif);font-variation-settings:"opsz" 72}
+.mbr{display:none}
+@media(max-width:600px){.mbr{display:inline}.mark{line-height:1.15}}
 </style>
 </head>
 <body>
 <nav id="nav">
   <div class="wrap">
-    <a class="mark" href="index.html"><i></i><span><span class="jj">J</span>ane Chuprin-Bucher, MD, PhD</span></a>
+    <a class="mark" href="index.html"><i></i><span><span class="jj">J</span>ane Chuprin-<br class="mbr">Bucher, MD, PhD</span></a>
     <ul>
       <li class="hide-sm"><a href="index.html#top">About</a></li>
       <li><a href="cv-at-a-glance.html">CV</a></li>
